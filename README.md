@@ -50,69 +50,37 @@ Me gusta **cerrar el ciclo completo**: diseñar, construir el frontend y el back
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://agrotech-t-web.onrender.com"><img src="https://portafolio-cristian-deysdayr.vercel.app/proyectos/agrotech-t.png" alt="AGROTECH-T" width="100%" /></a>
+### [ARGOS](https://github.com/cris329/ARGOS)
 
-### AGROTECH-T
+Asistente de escritorio que corre en la propia máquina. Analiza mercados con datos de Binance, lee noticias y controla el PC.
 
-Sistema para la finca: cuentas, roles, inventario, galpón, reportes e **IoT**. Proyecto formativo de la tecnología en desarrollo de software.
+Python
 
-React · TypeScript · Django REST · MariaDB · Redis · Docker · MQTT
-
-**[Ver demo](https://agrotech-t-web.onrender.com)**
+**[Ver repositorio](https://github.com/cris329/ARGOS)**
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://cdattg.dataguaviare.site"><img src="https://portafolio-cristian-deysdayr.vercel.app/proyectos/cdattg-web.png" alt="CDATTG-WEB" width="100%" /></a>
+### [BOT_AUTOMATIZADO_BACKEND](https://github.com/cris329/BOT_AUTOMATIZADO_BACKEND)
 
-### CDATTG-WEB
+API para consultar SofíaPlus y Betowa, con inicio de sesión y ejecución en Docker.
 
-Plataforma del CDATTG: usuarios, roles, asistencias, personas, sedes y ambientes, con autenticación **JWT**.
+Python
 
-React · Tailwind · Go (Gin) · PostgreSQL · JWT · Docker
-
-**[Ver demo](https://cdattg.dataguaviare.site)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://cyber-slime-arcade-pink.vercel.app"><img src="https://portafolio-cristian-deysdayr.vercel.app/proyectos/cyber-slime.webp" alt="Cyber Slime" width="100%" /></a>
-
-### Cyber Slime
-
-Arcade en el navegador: rebotes neón y control con mando mediante la **Gamepad API**.
-
-Phaser · TypeScript · Vite
-
-**[Jugar ahora](https://cyber-slime-arcade-pink.vercel.app)**
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://katy-cardona-nails.vercel.app/"><img src="https://portafolio-cristian-deysdayr.vercel.app/proyectos/kate.webp" alt="KATE" width="100%" /></a>
-
-### KATE
-
-Página de Katy Cardona Nails: servicios de uñas y reserva de citas por Instagram, pensada para el celular.
-
-HTML · CSS · JavaScript
-
-**[Ver sitio](https://katy-cardona-nails.vercel.app/)**
+**[Ver repositorio](https://github.com/cris329/BOT_AUTOMATIZADO_BACKEND)**
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### TXT Controller
+### [login-backend](https://github.com/cris329/login-backend)
 
-Control del robot **Futballroboter (Fischertechnik TXT 4.0)** desde el PC: teclado, botones, mando Xbox y cámara con **visión artificial**.
+API de acceso escrita en Go, con Gin, PostgreSQL y Docker.
 
-Python · Flask · MQTT · OpenCV · YOLO
+Go · Gin · PostgreSQL
 
-**[Ver panel](https://txt-fischertechnik.onrender.com)**
+**[Ver repositorio](https://github.com/cris329/login-backend)**
 
 </td>
 </tr>
