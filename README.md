@@ -15,14 +15,7 @@
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
 ## Sobre mí
 
-Soy **Cristian Deysdayr Jiménez Grajales**, desarrollador **full stack** de **San José del Guaviare, Colombia**.
-
-Me gusta **cerrar el ciclo completo**: diseñar, construir el frontend y el backend, y dejar la aplicación **en línea, funcionando bien y con buen diseño**.
-
-- Aprendiz de **Tecnólogo en Análisis y Desarrollo de Software** (SENA)
-- **Técnico en Sistemas** — graduado en noviembre de 2024
-- Frontend con **React + TypeScript**, backend con **Django REST** y **Go (Gin)**
-- También llevo el software fuera de la web: **IoT, robótica y visión artificial**
+Desarrollador **full stack** en **San José del Guaviare, Colombia**. Diseño, construyo y despliego aplicaciones completas: me encargo del frontend y del backend, y las dejo en producción funcionando bien y con buen diseño. **Técnico en Sistemas** (2024) y aprendiz de **Tecnólogo en Análisis y Desarrollo de Software** en el SENA. También llevo el software más allá de la web: **IoT, robótica y visión artificial**.
 
 <!-- ═══════════════════════════ STACK ═══════════════════════════ -->
 ## Stack
