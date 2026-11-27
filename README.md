@@ -7,7 +7,6 @@
 
 <a href="https://portafolio-cristian-deysdayr.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" /></a>
 <a href="mailto:cj.deysdayr@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://wa.me/573152029333"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 
 </div>
 
@@ -141,7 +140,7 @@ Más proyectos y casos de estudio en el **[portafolio](https://portafolio-cristi
 
 ¿Tienes un proyecto en mente o una oportunidad? Escríbeme y lo llevamos del concepto al despliegue.
 
-**[Portafolio](https://portafolio-cristian-deysdayr.vercel.app/)** · **[Email](mailto:cj.deysdayr@gmail.com)** · **[WhatsApp](https://wa.me/573152029333)**
+**[Portafolio](https://portafolio-cristian-deysdayr.vercel.app/)** · **[Email](mailto:cj.deysdayr@gmail.com)**
 
 </div>
 
