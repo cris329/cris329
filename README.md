@@ -16,10 +16,6 @@
 <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
 ## Sobre mí
 
-<table>
-<tr>
-<td width="62%" valign="top">
-
 Soy **Cristian Deysdayr Jiménez Grajales**, desarrollador **full stack** de **San José del Guaviare, Colombia**.
 
 Me gusta **cerrar el ciclo completo**: diseñar, construir el frontend y el backend, y dejar la aplicación **en línea, funcionando bien y con buen diseño**.
@@ -28,26 +24,6 @@ Me gusta **cerrar el ciclo completo**: diseñar, construir el frontend y el back
 - **Técnico en Sistemas** — graduado en noviembre de 2024
 - Frontend con **React + TypeScript**, backend con **Django REST** y **Go (Gin)**
 - También llevo el software fuera de la web: **IoT, robótica y visión artificial**
-
-</td>
-<td width="38%" valign="top">
-
-```ts
-const cristian = {
-  rol: "Full Stack Developer",
-  ubicacion: "Colombia",
-  frontend: ["React", "TypeScript", "Tailwind"],
-  backend: ["Go", "Django REST", "Flask"],
-  datos: ["PostgreSQL", "MySQL", "MariaDB"],
-  devops: ["Docker", "Nginx", "Git"],
-  extra: ["MQTT", "OpenCV", "YOLO"],
-  lema: "Del concepto al despliegue",
-};
-```
-
-</td>
-</tr>
-</table>
 
 <!-- ═══════════════════════════ STACK ═══════════════════════════ -->
 ## Stack
